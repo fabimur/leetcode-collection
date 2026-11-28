@@ -8,5 +8,4 @@ class Solution:
         for char in t:
             if freq[char] == 0:
                 return char
-
             freq[char] -= 1
