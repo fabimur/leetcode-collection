@@ -67,6 +67,7 @@ A collection of my resolved Leetcode problems.
 | [0009-palindrome-number](https://github.com/FabiMur/leetcode-collection/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/FabiMur/leetcode-collection/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/FabiMur/leetcode-collection/tree/master/0189-rotate-array) |
+| [0263-ugly-number](https://github.com/FabiMur/leetcode-collection/tree/master/0263-ugly-number) |
 | [0380-insert-delete-getrandom-o1](https://github.com/FabiMur/leetcode-collection/tree/master/0380-insert-delete-getrandom-o1) |
 | [0412-fizz-buzz](https://github.com/FabiMur/leetcode-collection/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/FabiMur/leetcode-collection/tree/master/0509-fibonacci-number) |
