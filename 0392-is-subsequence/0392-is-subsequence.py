@@ -1,17 +1,18 @@
 class Solution:
     def isSubsequence(self, s: str, t: str) -> bool:
-        if(len(s) > len(t)):
+        if len(s) > len(t):
             return False
-
-        short_pointer = 0
-        long_pointer = 0
-
-        while short_pointer < len(s) and long_pointer < len(t):
-            if s[short_pointer] == t[long_pointer]:
-                short_pointer += 1
-                long_pointer += 1
-            else:
-                long_pointer += 1
         
-        return short_pointer == len(s)
+
+        s_pointer = 0
+        t_pointer = 0
+
+        while s_pointer < len(s) and t_pointer < len(t):
+            if s[s_pointer] == t[t_pointer]:
+                s_pointer += 1
+                t_pointer += 1
+            else:
+                t_pointer += 1
+        
+        return len(s) == s_pointer
         
