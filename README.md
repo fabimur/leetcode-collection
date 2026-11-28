@@ -6,6 +6,7 @@ A collection of my resolved Leetcode problems.
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/FabiMur/leetcode-collection/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/FabiMur/leetcode-collection/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/FabiMur/leetcode-collection/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/FabiMur/leetcode-collection/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -35,6 +36,7 @@ A collection of my resolved Leetcode problems.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/FabiMur/leetcode-collection/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/FabiMur/leetcode-collection/tree/master/0005-longest-palindromic-substring) |
 | [0014-longest-common-prefix](https://github.com/FabiMur/leetcode-collection/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/FabiMur/leetcode-collection/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/FabiMur/leetcode-collection/tree/master/0049-group-anagrams) |
@@ -264,6 +266,7 @@ A collection of my resolved Leetcode problems.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/FabiMur/leetcode-collection/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/FabiMur/leetcode-collection/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/FabiMur/leetcode-collection/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/FabiMur/leetcode-collection/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -622,4 +625,8 @@ A collection of my resolved Leetcode problems.
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/FabiMur/leetcode-collection/tree/master/0287-find-the-duplicate-number) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/FabiMur/leetcode-collection/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
