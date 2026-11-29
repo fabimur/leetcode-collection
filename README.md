@@ -130,6 +130,7 @@ A collection of my resolved Leetcode problems.
 | [0347-top-k-frequent-elements](https://github.com/FabiMur/leetcode-collection/tree/master/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](https://github.com/FabiMur/leetcode-collection/tree/master/0380-insert-delete-getrandom-o1) |
 | [0410-split-array-largest-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0410-split-array-largest-sum) |
+| [0416-partition-equal-subset-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0416-partition-equal-subset-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/FabiMur/leetcode-collection/tree/master/0417-pacific-atlantic-water-flow) |
 | [0454-4sum-ii](https://github.com/FabiMur/leetcode-collection/tree/master/0454-4sum-ii) |
 | [0485-max-consecutive-ones](https://github.com/FabiMur/leetcode-collection/tree/master/0485-max-consecutive-ones) |
@@ -317,6 +318,7 @@ A collection of my resolved Leetcode problems.
 | [0322-coin-change](https://github.com/FabiMur/leetcode-collection/tree/master/0322-coin-change) |
 | [0392-is-subsequence](https://github.com/FabiMur/leetcode-collection/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0410-split-array-largest-sum) |
+| [0416-partition-equal-subset-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/FabiMur/leetcode-collection/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/FabiMur/leetcode-collection/tree/master/0746-min-cost-climbing-stairs) |
 | [1143-longest-common-subsequence](https://github.com/FabiMur/leetcode-collection/tree/master/1143-longest-common-subsequence) |
@@ -538,6 +540,7 @@ A collection of my resolved Leetcode problems.
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/FabiMur/leetcode-collection/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0416-partition-equal-subset-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -699,4 +702,8 @@ A collection of my resolved Leetcode problems.
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/FabiMur/leetcode-collection/tree/master/1143-longest-common-subsequence) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
