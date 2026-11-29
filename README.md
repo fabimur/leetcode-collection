@@ -41,6 +41,7 @@ A collection of my resolved Leetcode problems.
 | [0020-valid-parentheses](https://github.com/FabiMur/leetcode-collection/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/FabiMur/leetcode-collection/tree/master/0049-group-anagrams) |
 | [0079-word-search](https://github.com/FabiMur/leetcode-collection/tree/master/0079-word-search) |
+| [0091-decode-ways](https://github.com/FabiMur/leetcode-collection/tree/master/0091-decode-ways) |
 | [0125-valid-palindrome](https://github.com/FabiMur/leetcode-collection/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/FabiMur/leetcode-collection/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/FabiMur/leetcode-collection/tree/master/0242-valid-anagram) |
@@ -279,6 +280,7 @@ A collection of my resolved Leetcode problems.
 | [0042-trapping-rain-water](https://github.com/FabiMur/leetcode-collection/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/FabiMur/leetcode-collection/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/FabiMur/leetcode-collection/tree/master/0070-climbing-stairs) |
+| [0091-decode-ways](https://github.com/FabiMur/leetcode-collection/tree/master/0091-decode-ways) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/FabiMur/leetcode-collection/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/FabiMur/leetcode-collection/tree/master/0198-house-robber) |
