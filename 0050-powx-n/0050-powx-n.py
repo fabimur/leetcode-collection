@@ -7,7 +7,8 @@ class Solution:
         while n > 0:
             if n % 2 == 1:
                 result *= x
+            
             x *= x
             n //= 2
 
-        return 1.0 / result if negative else result
+        return 1.0/result if negative else result
