@@ -75,6 +75,7 @@ A collection of my resolved Leetcode problems.
 | [0009-palindrome-number](https://github.com/FabiMur/leetcode-collection/tree/master/0009-palindrome-number) |
 | [0029-divide-two-integers](https://github.com/FabiMur/leetcode-collection/tree/master/0029-divide-two-integers) |
 | [0048-rotate-image](https://github.com/FabiMur/leetcode-collection/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/FabiMur/leetcode-collection/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/FabiMur/leetcode-collection/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/FabiMur/leetcode-collection/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/FabiMur/leetcode-collection/tree/master/0263-ugly-number) |
@@ -214,6 +215,7 @@ A collection of my resolved Leetcode problems.
 | ------- |
 | [0002-add-two-numbers](https://github.com/FabiMur/leetcode-collection/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/FabiMur/leetcode-collection/tree/master/0021-merge-two-sorted-lists) |
+| [0050-powx-n](https://github.com/FabiMur/leetcode-collection/tree/master/0050-powx-n) |
 | [0509-fibonacci-number](https://github.com/FabiMur/leetcode-collection/tree/master/0509-fibonacci-number) |
 ## Sorting
 |  |
