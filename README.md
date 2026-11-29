@@ -72,6 +72,7 @@ A collection of my resolved Leetcode problems.
 | ------- |
 | [0002-add-two-numbers](https://github.com/FabiMur/leetcode-collection/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/FabiMur/leetcode-collection/tree/master/0009-palindrome-number) |
+| [0029-divide-two-integers](https://github.com/FabiMur/leetcode-collection/tree/master/0029-divide-two-integers) |
 | [0048-rotate-image](https://github.com/FabiMur/leetcode-collection/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/FabiMur/leetcode-collection/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/FabiMur/leetcode-collection/tree/master/0189-rotate-array) |
@@ -431,6 +432,7 @@ A collection of my resolved Leetcode problems.
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/FabiMur/leetcode-collection/tree/master/0029-divide-two-integers) |
 | [0287-find-the-duplicate-number](https://github.com/FabiMur/leetcode-collection/tree/master/0287-find-the-duplicate-number) |
 | [0389-find-the-difference](https://github.com/FabiMur/leetcode-collection/tree/master/0389-find-the-difference) |
 ## Euclidean Algorithm
