@@ -83,6 +83,7 @@ A collection of my resolved Leetcode problems.
 | [0523-continuous-subarray-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0523-continuous-subarray-sum) |
 | [0973-k-closest-points-to-origin](https://github.com/FabiMur/leetcode-collection/tree/master/0973-k-closest-points-to-origin) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/FabiMur/leetcode-collection/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1137-n-th-tribonacci-number](https://github.com/FabiMur/leetcode-collection/tree/master/1137-n-th-tribonacci-number) |
 | [1146-greatest-common-divisor-of-strings](https://github.com/FabiMur/leetcode-collection/tree/master/1146-greatest-common-divisor-of-strings) |
 | [1248-count-number-of-nice-subarrays](https://github.com/FabiMur/leetcode-collection/tree/master/1248-count-number-of-nice-subarrays) |
 ## Array
@@ -322,6 +323,7 @@ A collection of my resolved Leetcode problems.
 | [0416-partition-equal-subset-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/FabiMur/leetcode-collection/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/FabiMur/leetcode-collection/tree/master/0746-min-cost-climbing-stairs) |
+| [1137-n-th-tribonacci-number](https://github.com/FabiMur/leetcode-collection/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/FabiMur/leetcode-collection/tree/master/1143-longest-common-subsequence) |
 ## Prefix Sum
 |  |
@@ -466,6 +468,7 @@ A collection of my resolved Leetcode problems.
 | [0070-climbing-stairs](https://github.com/FabiMur/leetcode-collection/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/FabiMur/leetcode-collection/tree/master/0139-word-break) |
 | [0509-fibonacci-number](https://github.com/FabiMur/leetcode-collection/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/FabiMur/leetcode-collection/tree/master/1137-n-th-tribonacci-number) |
 ## Quicksort
 |  |
 | ------- |
