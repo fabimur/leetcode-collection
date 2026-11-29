@@ -46,6 +46,7 @@ A collection of my resolved Leetcode problems.
 | [0125-valid-palindrome](https://github.com/FabiMur/leetcode-collection/tree/master/0125-valid-palindrome) |
 | [0139-word-break](https://github.com/FabiMur/leetcode-collection/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/FabiMur/leetcode-collection/tree/master/0151-reverse-words-in-a-string) |
+| [0179-largest-number](https://github.com/FabiMur/leetcode-collection/tree/master/0179-largest-number) |
 | [0242-valid-anagram](https://github.com/FabiMur/leetcode-collection/tree/master/0242-valid-anagram) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/FabiMur/leetcode-collection/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0345-reverse-vowels-of-a-string](https://github.com/FabiMur/leetcode-collection/tree/master/0345-reverse-vowels-of-a-string) |
@@ -111,6 +112,7 @@ A collection of my resolved Leetcode problems.
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/FabiMur/leetcode-collection/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/FabiMur/leetcode-collection/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/FabiMur/leetcode-collection/tree/master/0169-majority-element) |
+| [0179-largest-number](https://github.com/FabiMur/leetcode-collection/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/FabiMur/leetcode-collection/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/FabiMur/leetcode-collection/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/FabiMur/leetcode-collection/tree/master/0200-number-of-islands) |
@@ -177,6 +179,7 @@ A collection of my resolved Leetcode problems.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/FabiMur/leetcode-collection/tree/master/0011-container-with-most-water) |
+| [0179-largest-number](https://github.com/FabiMur/leetcode-collection/tree/master/0179-largest-number) |
 | [0409-longest-palindrome](https://github.com/FabiMur/leetcode-collection/tree/master/0409-longest-palindrome) |
 | [0410-split-array-largest-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0410-split-array-largest-sum) |
 | [0605-can-place-flowers](https://github.com/FabiMur/leetcode-collection/tree/master/0605-can-place-flowers) |
@@ -208,6 +211,7 @@ A collection of my resolved Leetcode problems.
 | [0075-sort-colors](https://github.com/FabiMur/leetcode-collection/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/FabiMur/leetcode-collection/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/FabiMur/leetcode-collection/tree/master/0169-majority-element) |
+| [0179-largest-number](https://github.com/FabiMur/leetcode-collection/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/FabiMur/leetcode-collection/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/FabiMur/leetcode-collection/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/FabiMur/leetcode-collection/tree/master/0347-top-k-frequent-elements) |
