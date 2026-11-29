@@ -129,6 +129,7 @@ A collection of my resolved Leetcode problems.
 | [0724-find-pivot-index](https://github.com/FabiMur/leetcode-collection/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/FabiMur/leetcode-collection/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/FabiMur/leetcode-collection/tree/master/0735-asteroid-collision) |
+| [0746-min-cost-climbing-stairs](https://github.com/FabiMur/leetcode-collection/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/FabiMur/leetcode-collection/tree/master/0860-lemonade-change) |
 | [0867-transpose-matrix](https://github.com/FabiMur/leetcode-collection/tree/master/0867-transpose-matrix) |
 | [0881-boats-to-save-people](https://github.com/FabiMur/leetcode-collection/tree/master/0881-boats-to-save-people) |
@@ -282,6 +283,7 @@ A collection of my resolved Leetcode problems.
 | [0392-is-subsequence](https://github.com/FabiMur/leetcode-collection/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/FabiMur/leetcode-collection/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/FabiMur/leetcode-collection/tree/master/0746-min-cost-climbing-stairs) |
 ## Prefix Sum
 |  |
 | ------- |
