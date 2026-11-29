@@ -339,6 +339,7 @@ A collection of my resolved Leetcode problems.
 | [0435-non-overlapping-intervals](https://github.com/FabiMur/leetcode-collection/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/FabiMur/leetcode-collection/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/FabiMur/leetcode-collection/tree/master/0746-min-cost-climbing-stairs) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/FabiMur/leetcode-collection/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1137-n-th-tribonacci-number](https://github.com/FabiMur/leetcode-collection/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/FabiMur/leetcode-collection/tree/master/1143-longest-common-subsequence) |
 ## Prefix Sum
@@ -364,6 +365,7 @@ A collection of my resolved Leetcode problems.
 | [0239-sliding-window-maximum](https://github.com/FabiMur/leetcode-collection/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/FabiMur/leetcode-collection/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/FabiMur/leetcode-collection/tree/master/0621-task-scheduler) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/FabiMur/leetcode-collection/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0973-k-closest-points-to-origin](https://github.com/FabiMur/leetcode-collection/tree/master/0973-k-closest-points-to-origin) |
 | [2342-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/FabiMur/leetcode-collection/tree/master/2342-max-sum-of-a-pair-with-equal-sum-of-digits) |
 ## Bucket Sort
@@ -519,6 +521,7 @@ A collection of my resolved Leetcode problems.
 | [0652-find-duplicate-subtrees](https://github.com/FabiMur/leetcode-collection/tree/master/0652-find-duplicate-subtrees) |
 | [0695-max-area-of-island](https://github.com/FabiMur/leetcode-collection/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/FabiMur/leetcode-collection/tree/master/0733-flood-fill) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/FabiMur/leetcode-collection/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0979-distribute-coins-in-binary-tree](https://github.com/FabiMur/leetcode-collection/tree/master/0979-distribute-coins-in-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/FabiMur/leetcode-collection/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/FabiMur/leetcode-collection/tree/master/1254-number-of-closed-islands) |
@@ -543,6 +546,7 @@ A collection of my resolved Leetcode problems.
 | [0417-pacific-atlantic-water-flow](https://github.com/FabiMur/leetcode-collection/tree/master/0417-pacific-atlantic-water-flow) |
 | [0695-max-area-of-island](https://github.com/FabiMur/leetcode-collection/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/FabiMur/leetcode-collection/tree/master/0733-flood-fill) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/FabiMur/leetcode-collection/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1020-number-of-enclaves](https://github.com/FabiMur/leetcode-collection/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/FabiMur/leetcode-collection/tree/master/1254-number-of-closed-islands) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/FabiMur/leetcode-collection/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -637,6 +641,7 @@ A collection of my resolved Leetcode problems.
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/FabiMur/leetcode-collection/tree/master/0207-course-schedule) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/FabiMur/leetcode-collection/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Topological Sort
 |  |
 | ------- |
@@ -736,4 +741,8 @@ A collection of my resolved Leetcode problems.
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/FabiMur/leetcode-collection/tree/master/1051-height-checker) |
+## Shortest Path
+|  |
+| ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/FabiMur/leetcode-collection/tree/master/0787-cheapest-flights-within-k-stops) |
 <!---LeetCode Topics End-->
