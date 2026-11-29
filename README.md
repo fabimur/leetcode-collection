@@ -67,6 +67,7 @@ A collection of my resolved Leetcode problems.
 | [0002-add-two-numbers](https://github.com/FabiMur/leetcode-collection/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/FabiMur/leetcode-collection/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/FabiMur/leetcode-collection/tree/master/0048-rotate-image) |
+| [0070-climbing-stairs](https://github.com/FabiMur/leetcode-collection/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/FabiMur/leetcode-collection/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/FabiMur/leetcode-collection/tree/master/0263-ugly-number) |
 | [0380-insert-delete-getrandom-o1](https://github.com/FabiMur/leetcode-collection/tree/master/0380-insert-delete-getrandom-o1) |
@@ -274,6 +275,7 @@ A collection of my resolved Leetcode problems.
 | [0005-longest-palindromic-substring](https://github.com/FabiMur/leetcode-collection/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/FabiMur/leetcode-collection/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/FabiMur/leetcode-collection/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/FabiMur/leetcode-collection/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/FabiMur/leetcode-collection/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0322-coin-change](https://github.com/FabiMur/leetcode-collection/tree/master/0322-coin-change) |
@@ -415,6 +417,7 @@ A collection of my resolved Leetcode problems.
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/FabiMur/leetcode-collection/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/FabiMur/leetcode-collection/tree/master/0509-fibonacci-number) |
 ## Quicksort
 |  |
