@@ -134,6 +134,7 @@ A collection of my resolved Leetcode problems.
 | [0410-split-array-largest-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0416-partition-equal-subset-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/FabiMur/leetcode-collection/tree/master/0417-pacific-atlantic-water-flow) |
+| [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/FabiMur/leetcode-collection/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0454-4sum-ii](https://github.com/FabiMur/leetcode-collection/tree/master/0454-4sum-ii) |
 | [0485-max-consecutive-ones](https://github.com/FabiMur/leetcode-collection/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/FabiMur/leetcode-collection/tree/master/0496-next-greater-element-i) |
@@ -189,6 +190,7 @@ A collection of my resolved Leetcode problems.
 | [0179-largest-number](https://github.com/FabiMur/leetcode-collection/tree/master/0179-largest-number) |
 | [0409-longest-palindrome](https://github.com/FabiMur/leetcode-collection/tree/master/0409-longest-palindrome) |
 | [0410-split-array-largest-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0410-split-array-largest-sum) |
+| [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/FabiMur/leetcode-collection/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0605-can-place-flowers](https://github.com/FabiMur/leetcode-collection/tree/master/0605-can-place-flowers) |
 | [0621-task-scheduler](https://github.com/FabiMur/leetcode-collection/tree/master/0621-task-scheduler) |
 | [0860-lemonade-change](https://github.com/FabiMur/leetcode-collection/tree/master/0860-lemonade-change) |
@@ -224,6 +226,7 @@ A collection of my resolved Leetcode problems.
 | [0242-valid-anagram](https://github.com/FabiMur/leetcode-collection/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/FabiMur/leetcode-collection/tree/master/0347-top-k-frequent-elements) |
 | [0389-find-the-difference](https://github.com/FabiMur/leetcode-collection/tree/master/0389-find-the-difference) |
+| [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/FabiMur/leetcode-collection/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0621-task-scheduler](https://github.com/FabiMur/leetcode-collection/tree/master/0621-task-scheduler) |
 | [0881-boats-to-save-people](https://github.com/FabiMur/leetcode-collection/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/FabiMur/leetcode-collection/tree/master/0905-sort-array-by-parity) |
