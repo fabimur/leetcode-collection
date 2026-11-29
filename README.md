@@ -149,6 +149,7 @@ A collection of my resolved Leetcode problems.
 | [0733-flood-fill](https://github.com/FabiMur/leetcode-collection/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/FabiMur/leetcode-collection/tree/master/0735-asteroid-collision) |
 | [0746-min-cost-climbing-stairs](https://github.com/FabiMur/leetcode-collection/tree/master/0746-min-cost-climbing-stairs) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/FabiMur/leetcode-collection/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0860-lemonade-change](https://github.com/FabiMur/leetcode-collection/tree/master/0860-lemonade-change) |
 | [0867-transpose-matrix](https://github.com/FabiMur/leetcode-collection/tree/master/0867-transpose-matrix) |
 | [0881-boats-to-save-people](https://github.com/FabiMur/leetcode-collection/tree/master/0881-boats-to-save-people) |
@@ -392,6 +393,7 @@ A collection of my resolved Leetcode problems.
 | [0300-longest-increasing-subsequence](https://github.com/FabiMur/leetcode-collection/tree/master/0300-longest-increasing-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0410-split-array-largest-sum) |
 | [0713-subarray-product-less-than-k](https://github.com/FabiMur/leetcode-collection/tree/master/0713-subarray-product-less-than-k) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/FabiMur/leetcode-collection/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/FabiMur/leetcode-collection/tree/master/1004-max-consecutive-ones-iii) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/FabiMur/leetcode-collection/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/FabiMur/leetcode-collection/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -706,4 +708,8 @@ A collection of my resolved Leetcode problems.
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0416-partition-equal-subset-sum) |
+## Ternary Search
+|  |
+| ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/FabiMur/leetcode-collection/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
