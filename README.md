@@ -28,6 +28,7 @@ A collection of my resolved Leetcode problems.
 | [0408-valid-word-abbreviation](https://github.com/FabiMur/leetcode-collection/tree/master/0408-valid-word-abbreviation) |
 | [0567-permutation-in-string](https://github.com/FabiMur/leetcode-collection/tree/master/0567-permutation-in-string) |
 | [0881-boats-to-save-people](https://github.com/FabiMur/leetcode-collection/tree/master/0881-boats-to-save-people) |
+| [0905-sort-array-by-parity](https://github.com/FabiMur/leetcode-collection/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/FabiMur/leetcode-collection/tree/master/0977-squares-of-a-sorted-array) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/FabiMur/leetcode-collection/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/FabiMur/leetcode-collection/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -156,6 +157,7 @@ A collection of my resolved Leetcode problems.
 | [0881-boats-to-save-people](https://github.com/FabiMur/leetcode-collection/tree/master/0881-boats-to-save-people) |
 | [0896-monotonic-array](https://github.com/FabiMur/leetcode-collection/tree/master/0896-monotonic-array) |
 | [0904-fruit-into-baskets](https://github.com/FabiMur/leetcode-collection/tree/master/0904-fruit-into-baskets) |
+| [0905-sort-array-by-parity](https://github.com/FabiMur/leetcode-collection/tree/master/0905-sort-array-by-parity) |
 | [0930-binary-subarrays-with-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0930-binary-subarrays-with-sum) |
 | [0973-k-closest-points-to-origin](https://github.com/FabiMur/leetcode-collection/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/FabiMur/leetcode-collection/tree/master/0977-squares-of-a-sorted-array) |
@@ -224,6 +226,7 @@ A collection of my resolved Leetcode problems.
 | [0389-find-the-difference](https://github.com/FabiMur/leetcode-collection/tree/master/0389-find-the-difference) |
 | [0621-task-scheduler](https://github.com/FabiMur/leetcode-collection/tree/master/0621-task-scheduler) |
 | [0881-boats-to-save-people](https://github.com/FabiMur/leetcode-collection/tree/master/0881-boats-to-save-people) |
+| [0905-sort-array-by-parity](https://github.com/FabiMur/leetcode-collection/tree/master/0905-sort-array-by-parity) |
 | [0973-k-closest-points-to-origin](https://github.com/FabiMur/leetcode-collection/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/FabiMur/leetcode-collection/tree/master/0977-squares-of-a-sorted-array) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/FabiMur/leetcode-collection/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
