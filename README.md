@@ -166,6 +166,7 @@ A collection of my resolved Leetcode problems.
 | [1004-max-consecutive-ones-iii](https://github.com/FabiMur/leetcode-collection/tree/master/1004-max-consecutive-ones-iii) |
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/FabiMur/leetcode-collection/tree/master/1010-pairs-of-songs-with-total-durations-divisible-by-60) |
 | [1020-number-of-enclaves](https://github.com/FabiMur/leetcode-collection/tree/master/1020-number-of-enclaves) |
+| [1051-height-checker](https://github.com/FabiMur/leetcode-collection/tree/master/1051-height-checker) |
 | [1207-unique-number-of-occurrences](https://github.com/FabiMur/leetcode-collection/tree/master/1207-unique-number-of-occurrences) |
 | [1248-count-number-of-nice-subarrays](https://github.com/FabiMur/leetcode-collection/tree/master/1248-count-number-of-nice-subarrays) |
 | [1254-number-of-closed-islands](https://github.com/FabiMur/leetcode-collection/tree/master/1254-number-of-closed-islands) |
@@ -235,6 +236,7 @@ A collection of my resolved Leetcode problems.
 | [0905-sort-array-by-parity](https://github.com/FabiMur/leetcode-collection/tree/master/0905-sort-array-by-parity) |
 | [0973-k-closest-points-to-origin](https://github.com/FabiMur/leetcode-collection/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/FabiMur/leetcode-collection/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/FabiMur/leetcode-collection/tree/master/1051-height-checker) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/FabiMur/leetcode-collection/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/FabiMur/leetcode-collection/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/FabiMur/leetcode-collection/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -677,6 +679,7 @@ A collection of my resolved Leetcode problems.
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/FabiMur/leetcode-collection/tree/master/0075-sort-colors) |
+| [1051-height-checker](https://github.com/FabiMur/leetcode-collection/tree/master/1051-height-checker) |
 ## Trie
 |  |
 | ------- |
@@ -725,4 +728,8 @@ A collection of my resolved Leetcode problems.
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/FabiMur/leetcode-collection/tree/master/0852-peak-index-in-a-mountain-array) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/FabiMur/leetcode-collection/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
