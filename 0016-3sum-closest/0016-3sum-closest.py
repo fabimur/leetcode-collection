@@ -10,7 +10,7 @@ class Solution:
             while left < right:
                 current = nums[i] + nums[left] + nums[right]
 
-                if abs(current - target) < abs(best - target):
+                if abs(target - current) < abs(target - best):
                     best = current
 
                 if current < target:
