@@ -127,6 +127,7 @@ A collection of my resolved Leetcode problems.
 | [0410-split-array-largest-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0410-split-array-largest-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/FabiMur/leetcode-collection/tree/master/0417-pacific-atlantic-water-flow) |
 | [0454-4sum-ii](https://github.com/FabiMur/leetcode-collection/tree/master/0454-4sum-ii) |
+| [0485-max-consecutive-ones](https://github.com/FabiMur/leetcode-collection/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/FabiMur/leetcode-collection/tree/master/0496-next-greater-element-i) |
 | [0498-diagonal-traverse](https://github.com/FabiMur/leetcode-collection/tree/master/0498-diagonal-traverse) |
 | [0523-continuous-subarray-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0523-continuous-subarray-sum) |
