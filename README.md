@@ -105,6 +105,7 @@ A collection of my resolved Leetcode problems.
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/FabiMur/leetcode-collection/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/FabiMur/leetcode-collection/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/FabiMur/leetcode-collection/tree/master/0189-rotate-array) |
+| [0198-house-robber](https://github.com/FabiMur/leetcode-collection/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/FabiMur/leetcode-collection/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/FabiMur/leetcode-collection/tree/master/0217-contains-duplicate) |
@@ -279,6 +280,7 @@ A collection of my resolved Leetcode problems.
 | [0070-climbing-stairs](https://github.com/FabiMur/leetcode-collection/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/FabiMur/leetcode-collection/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0198-house-robber](https://github.com/FabiMur/leetcode-collection/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/FabiMur/leetcode-collection/tree/master/0322-coin-change) |
 | [0392-is-subsequence](https://github.com/FabiMur/leetcode-collection/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0410-split-array-largest-sum) |
