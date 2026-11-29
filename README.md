@@ -43,6 +43,7 @@ A collection of my resolved Leetcode problems.
 | [0079-word-search](https://github.com/FabiMur/leetcode-collection/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/FabiMur/leetcode-collection/tree/master/0091-decode-ways) |
 | [0125-valid-palindrome](https://github.com/FabiMur/leetcode-collection/tree/master/0125-valid-palindrome) |
+| [0139-word-break](https://github.com/FabiMur/leetcode-collection/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/FabiMur/leetcode-collection/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/FabiMur/leetcode-collection/tree/master/0242-valid-anagram) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/FabiMur/leetcode-collection/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -102,6 +103,7 @@ A collection of my resolved Leetcode problems.
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/FabiMur/leetcode-collection/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/FabiMur/leetcode-collection/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/FabiMur/leetcode-collection/tree/master/0130-surrounded-regions) |
+| [0139-word-break](https://github.com/FabiMur/leetcode-collection/tree/master/0139-word-break) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/FabiMur/leetcode-collection/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/FabiMur/leetcode-collection/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/FabiMur/leetcode-collection/tree/master/0169-majority-element) |
@@ -214,6 +216,7 @@ A collection of my resolved Leetcode problems.
 | [0049-group-anagrams](https://github.com/FabiMur/leetcode-collection/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/FabiMur/leetcode-collection/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/FabiMur/leetcode-collection/tree/master/0128-longest-consecutive-sequence) |
+| [0139-word-break](https://github.com/FabiMur/leetcode-collection/tree/master/0139-word-break) |
 | [0146-lru-cache](https://github.com/FabiMur/leetcode-collection/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/FabiMur/leetcode-collection/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/FabiMur/leetcode-collection/tree/master/0217-contains-duplicate) |
@@ -283,6 +286,7 @@ A collection of my resolved Leetcode problems.
 | [0091-decode-ways](https://github.com/FabiMur/leetcode-collection/tree/master/0091-decode-ways) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/FabiMur/leetcode-collection/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0139-word-break](https://github.com/FabiMur/leetcode-collection/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/FabiMur/leetcode-collection/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/FabiMur/leetcode-collection/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/FabiMur/leetcode-collection/tree/master/0322-coin-change) |
@@ -426,6 +430,7 @@ A collection of my resolved Leetcode problems.
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/FabiMur/leetcode-collection/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/FabiMur/leetcode-collection/tree/master/0139-word-break) |
 | [0509-fibonacci-number](https://github.com/FabiMur/leetcode-collection/tree/master/0509-fibonacci-number) |
 ## Quicksort
 |  |
@@ -627,6 +632,7 @@ A collection of my resolved Leetcode problems.
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/FabiMur/leetcode-collection/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/FabiMur/leetcode-collection/tree/master/0139-word-break) |
 ## Backtracking
 |  |
 | ------- |
@@ -649,4 +655,8 @@ A collection of my resolved Leetcode problems.
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/FabiMur/leetcode-collection/tree/master/0005-longest-palindromic-substring) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/FabiMur/leetcode-collection/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
