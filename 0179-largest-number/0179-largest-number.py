@@ -11,9 +11,10 @@ class Solution:
             return 0
 
         numbers = [str(num) for num in nums]
-        numbers.sort(key=cmp_to_key(compare))
+        numbers.sort(key = cmp_to_key(compare))
 
-        if numbers[0] == "0":
+        if numbers [0] == "0":
             return "0"
+
 
         return "".join(numbers)
