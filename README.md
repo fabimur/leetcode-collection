@@ -161,6 +161,7 @@ A collection of my resolved Leetcode problems.
 | [0724-find-pivot-index](https://github.com/FabiMur/leetcode-collection/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/FabiMur/leetcode-collection/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/FabiMur/leetcode-collection/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/FabiMur/leetcode-collection/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/FabiMur/leetcode-collection/tree/master/0746-min-cost-climbing-stairs) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/FabiMur/leetcode-collection/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0860-lemonade-change](https://github.com/FabiMur/leetcode-collection/tree/master/0860-lemonade-change) |
@@ -326,6 +327,7 @@ A collection of my resolved Leetcode problems.
 | [0496-next-greater-element-i](https://github.com/FabiMur/leetcode-collection/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/FabiMur/leetcode-collection/tree/master/0678-valid-parenthesis-string) |
 | [0735-asteroid-collision](https://github.com/FabiMur/leetcode-collection/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/FabiMur/leetcode-collection/tree/master/0739-daily-temperatures) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/FabiMur/leetcode-collection/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/FabiMur/leetcode-collection/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/FabiMur/leetcode-collection/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
@@ -649,6 +651,7 @@ A collection of my resolved Leetcode problems.
 | ------- |
 | [0042-trapping-rain-water](https://github.com/FabiMur/leetcode-collection/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/FabiMur/leetcode-collection/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/FabiMur/leetcode-collection/tree/master/0739-daily-temperatures) |
 ## Monotonic Queue
 |  |
 | ------- |
