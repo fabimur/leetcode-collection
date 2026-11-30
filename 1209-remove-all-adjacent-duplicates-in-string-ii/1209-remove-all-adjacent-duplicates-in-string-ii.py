@@ -3,11 +3,11 @@ class Solution:
         stack = []
 
         for c in s:
-            if stack and c == stack[-1][0]:
+            if stack and stack[-1][0] == c:
                 stack[-1][1] += 1
                 if stack[-1][1] == k:
                     stack.pop()
             else:
-                stack.append([c,1])
+                stack.append([c, 1])
 
         return "".join(ch * cnt for ch, cnt in stack)
