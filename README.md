@@ -43,6 +43,7 @@ A collection of my resolved Leetcode problems.
 | [0014-longest-common-prefix](https://github.com/FabiMur/leetcode-collection/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/FabiMur/leetcode-collection/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/FabiMur/leetcode-collection/tree/master/0049-group-anagrams) |
+| [0071-simplify-path](https://github.com/FabiMur/leetcode-collection/tree/master/0071-simplify-path) |
 | [0079-word-search](https://github.com/FabiMur/leetcode-collection/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/FabiMur/leetcode-collection/tree/master/0091-decode-ways) |
 | [0125-valid-palindrome](https://github.com/FabiMur/leetcode-collection/tree/master/0125-valid-palindrome) |
@@ -316,6 +317,7 @@ A collection of my resolved Leetcode problems.
 | ------- |
 | [0020-valid-parentheses](https://github.com/FabiMur/leetcode-collection/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/FabiMur/leetcode-collection/tree/master/0042-trapping-rain-water) |
+| [0071-simplify-path](https://github.com/FabiMur/leetcode-collection/tree/master/0071-simplify-path) |
 | [0094-binary-tree-inorder-traversal](https://github.com/FabiMur/leetcode-collection/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/FabiMur/leetcode-collection/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/FabiMur/leetcode-collection/tree/master/0150-evaluate-reverse-polish-notation) |
