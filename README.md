@@ -80,6 +80,7 @@ A collection of my resolved Leetcode problems.
 | [0048-rotate-image](https://github.com/FabiMur/leetcode-collection/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/FabiMur/leetcode-collection/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/FabiMur/leetcode-collection/tree/master/0070-climbing-stairs) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/FabiMur/leetcode-collection/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/FabiMur/leetcode-collection/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/FabiMur/leetcode-collection/tree/master/0263-ugly-number) |
 | [0380-insert-delete-getrandom-o1](https://github.com/FabiMur/leetcode-collection/tree/master/0380-insert-delete-getrandom-o1) |
@@ -117,6 +118,7 @@ A collection of my resolved Leetcode problems.
 | [0128-longest-consecutive-sequence](https://github.com/FabiMur/leetcode-collection/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/FabiMur/leetcode-collection/tree/master/0130-surrounded-regions) |
 | [0139-word-break](https://github.com/FabiMur/leetcode-collection/tree/master/0139-word-break) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/FabiMur/leetcode-collection/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/FabiMur/leetcode-collection/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/FabiMur/leetcode-collection/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/FabiMur/leetcode-collection/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -316,6 +318,7 @@ A collection of my resolved Leetcode problems.
 | [0042-trapping-rain-water](https://github.com/FabiMur/leetcode-collection/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/FabiMur/leetcode-collection/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/FabiMur/leetcode-collection/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/FabiMur/leetcode-collection/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0496-next-greater-element-i](https://github.com/FabiMur/leetcode-collection/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/FabiMur/leetcode-collection/tree/master/0678-valid-parenthesis-string) |
 | [0735-asteroid-collision](https://github.com/FabiMur/leetcode-collection/tree/master/0735-asteroid-collision) |
