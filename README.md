@@ -67,6 +67,7 @@ A collection of my resolved Leetcode problems.
 | [1071-greatest-common-divisor-of-strings](https://github.com/FabiMur/leetcode-collection/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1143-longest-common-subsequence](https://github.com/FabiMur/leetcode-collection/tree/master/1143-longest-common-subsequence) |
 | [1146-greatest-common-divisor-of-strings](https://github.com/FabiMur/leetcode-collection/tree/master/1146-greatest-common-divisor-of-strings) |
+| [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/FabiMur/leetcode-collection/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/FabiMur/leetcode-collection/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1396-design-underground-system](https://github.com/FabiMur/leetcode-collection/tree/master/1396-design-underground-system) |
 | [1768-merge-strings-alternately](https://github.com/FabiMur/leetcode-collection/tree/master/1768-merge-strings-alternately) |
@@ -326,6 +327,7 @@ A collection of my resolved Leetcode problems.
 | [0678-valid-parenthesis-string](https://github.com/FabiMur/leetcode-collection/tree/master/0678-valid-parenthesis-string) |
 | [0735-asteroid-collision](https://github.com/FabiMur/leetcode-collection/tree/master/0735-asteroid-collision) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/FabiMur/leetcode-collection/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/FabiMur/leetcode-collection/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/FabiMur/leetcode-collection/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 ## Bracket Sequences
 |  |
