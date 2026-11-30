@@ -1,14 +1,21 @@
 class Solution:
     def nextGreaterElement( self, nums1: list[int], nums2: list[int]) -> list[int]:
 
-        stack = []
+        stack = [] 
         next_greater = {}
 
-        for num in nums2:
-            while stack and num > stack[-1]:
-                smaller = stack.pop()
-                next_greater[smaller] = num
+        for n2 in nums2:
+            while stack and stack[-1] < n2:
+                next_greater[stack[-1]] = n2 
+                stack.pop()
+            stack.append(n2)
 
-            stack.append(num)
+        result = []
+        for n1 in nums1:
+            if n1 in next_greater:
+                result.append(next_greater[n1])
+            else:
+                result.append(-1)
 
-        return [next_greater.get(num, -1) for num in nums1]
+        return result
+
