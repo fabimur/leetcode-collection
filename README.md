@@ -61,6 +61,7 @@ A collection of my resolved Leetcode problems.
 | [0424-longest-repeating-character-replacement](https://github.com/FabiMur/leetcode-collection/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/FabiMur/leetcode-collection/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/FabiMur/leetcode-collection/tree/master/0567-permutation-in-string) |
+| [0678-valid-parenthesis-string](https://github.com/FabiMur/leetcode-collection/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/FabiMur/leetcode-collection/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/FabiMur/leetcode-collection/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1143-longest-common-subsequence](https://github.com/FabiMur/leetcode-collection/tree/master/1143-longest-common-subsequence) |
@@ -200,6 +201,7 @@ A collection of my resolved Leetcode problems.
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/FabiMur/leetcode-collection/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0605-can-place-flowers](https://github.com/FabiMur/leetcode-collection/tree/master/0605-can-place-flowers) |
 | [0621-task-scheduler](https://github.com/FabiMur/leetcode-collection/tree/master/0621-task-scheduler) |
+| [0678-valid-parenthesis-string](https://github.com/FabiMur/leetcode-collection/tree/master/0678-valid-parenthesis-string) |
 | [0860-lemonade-change](https://github.com/FabiMur/leetcode-collection/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/FabiMur/leetcode-collection/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/FabiMur/leetcode-collection/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -315,6 +317,7 @@ A collection of my resolved Leetcode problems.
 | [0094-binary-tree-inorder-traversal](https://github.com/FabiMur/leetcode-collection/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/FabiMur/leetcode-collection/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0496-next-greater-element-i](https://github.com/FabiMur/leetcode-collection/tree/master/0496-next-greater-element-i) |
+| [0678-valid-parenthesis-string](https://github.com/FabiMur/leetcode-collection/tree/master/0678-valid-parenthesis-string) |
 | [0735-asteroid-collision](https://github.com/FabiMur/leetcode-collection/tree/master/0735-asteroid-collision) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/FabiMur/leetcode-collection/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/FabiMur/leetcode-collection/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
@@ -322,6 +325,7 @@ A collection of my resolved Leetcode problems.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/FabiMur/leetcode-collection/tree/master/0020-valid-parentheses) |
+| [0678-valid-parenthesis-string](https://github.com/FabiMur/leetcode-collection/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/FabiMur/leetcode-collection/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Dynamic Programming
 |  |
@@ -344,6 +348,7 @@ A collection of my resolved Leetcode problems.
 | [0416-partition-equal-subset-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/FabiMur/leetcode-collection/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/FabiMur/leetcode-collection/tree/master/0509-fibonacci-number) |
+| [0678-valid-parenthesis-string](https://github.com/FabiMur/leetcode-collection/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/FabiMur/leetcode-collection/tree/master/0746-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/FabiMur/leetcode-collection/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1137-n-th-tribonacci-number](https://github.com/FabiMur/leetcode-collection/tree/master/1137-n-th-tribonacci-number) |
