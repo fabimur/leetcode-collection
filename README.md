@@ -138,6 +138,7 @@ A collection of my resolved Leetcode problems.
 | [0287-find-the-duplicate-number](https://github.com/FabiMur/leetcode-collection/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/FabiMur/leetcode-collection/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/FabiMur/leetcode-collection/tree/master/0322-coin-change) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/FabiMur/leetcode-collection/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0347-top-k-frequent-elements](https://github.com/FabiMur/leetcode-collection/tree/master/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](https://github.com/FabiMur/leetcode-collection/tree/master/0380-insert-delete-getrandom-o1) |
 | [0410-split-array-largest-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0410-split-array-largest-sum) |
@@ -354,6 +355,7 @@ A collection of my resolved Leetcode problems.
 | [0213-house-robber-ii](https://github.com/FabiMur/leetcode-collection/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/FabiMur/leetcode-collection/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/FabiMur/leetcode-collection/tree/master/0322-coin-change) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/FabiMur/leetcode-collection/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0392-is-subsequence](https://github.com/FabiMur/leetcode-collection/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0416-partition-equal-subset-sum) |
@@ -454,6 +456,7 @@ A collection of my resolved Leetcode problems.
 | [0079-word-search](https://github.com/FabiMur/leetcode-collection/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/FabiMur/leetcode-collection/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/FabiMur/leetcode-collection/tree/master/0200-number-of-islands) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/FabiMur/leetcode-collection/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0417-pacific-atlantic-water-flow](https://github.com/FabiMur/leetcode-collection/tree/master/0417-pacific-atlantic-water-flow) |
 | [0498-diagonal-traverse](https://github.com/FabiMur/leetcode-collection/tree/master/0498-diagonal-traverse) |
 | [0695-max-area-of-island](https://github.com/FabiMur/leetcode-collection/tree/master/0695-max-area-of-island) |
@@ -508,6 +511,7 @@ A collection of my resolved Leetcode problems.
 | ------- |
 | [0070-climbing-stairs](https://github.com/FabiMur/leetcode-collection/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/FabiMur/leetcode-collection/tree/master/0139-word-break) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/FabiMur/leetcode-collection/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0509-fibonacci-number](https://github.com/FabiMur/leetcode-collection/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/FabiMur/leetcode-collection/tree/master/1137-n-th-tribonacci-number) |
 ## Quicksort
@@ -537,6 +541,7 @@ A collection of my resolved Leetcode problems.
 | [0226-invert-binary-tree](https://github.com/FabiMur/leetcode-collection/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/FabiMur/leetcode-collection/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/FabiMur/leetcode-collection/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/FabiMur/leetcode-collection/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0404-sum-of-left-leaves](https://github.com/FabiMur/leetcode-collection/tree/master/0404-sum-of-left-leaves) |
 | [0417-pacific-atlantic-water-flow](https://github.com/FabiMur/leetcode-collection/tree/master/0417-pacific-atlantic-water-flow) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/FabiMur/leetcode-collection/tree/master/0501-find-mode-in-binary-search-tree) |
@@ -567,6 +572,7 @@ A collection of my resolved Leetcode problems.
 | [0226-invert-binary-tree](https://github.com/FabiMur/leetcode-collection/tree/master/0226-invert-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/FabiMur/leetcode-collection/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0322-coin-change](https://github.com/FabiMur/leetcode-collection/tree/master/0322-coin-change) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/FabiMur/leetcode-collection/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0404-sum-of-left-leaves](https://github.com/FabiMur/leetcode-collection/tree/master/0404-sum-of-left-leaves) |
 | [0417-pacific-atlantic-water-flow](https://github.com/FabiMur/leetcode-collection/tree/master/0417-pacific-atlantic-water-flow) |
 | [0695-max-area-of-island](https://github.com/FabiMur/leetcode-collection/tree/master/0695-max-area-of-island) |
@@ -668,15 +674,18 @@ A collection of my resolved Leetcode problems.
 | ------- |
 | [0133-clone-graph](https://github.com/FabiMur/leetcode-collection/tree/master/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/FabiMur/leetcode-collection/tree/master/0207-course-schedule) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/FabiMur/leetcode-collection/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/FabiMur/leetcode-collection/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Topological Sort
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/FabiMur/leetcode-collection/tree/master/0207-course-schedule) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/FabiMur/leetcode-collection/tree/master/0329-longest-increasing-path-in-a-matrix) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/FabiMur/leetcode-collection/tree/master/0207-course-schedule) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/FabiMur/leetcode-collection/tree/master/0329-longest-increasing-path-in-a-matrix) |
 ## Randomized
 |  |
 | ------- |
