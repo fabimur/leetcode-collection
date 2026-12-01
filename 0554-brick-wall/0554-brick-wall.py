@@ -1,14 +1,14 @@
+from collections import Counter
+
 class Solution:
     def leastBricks(self, wall: list[list[int]]) -> int:
-        edges = Counter()
+        rows = len(wall)
+        gaps = Counter()
 
         for row in wall:
-            pos = 0
+            col = 0
             for brick in row[:-1]:
-                pos += brick
-                edges[pos] += 1
+                col += brick
+                gaps[col] += 1
 
-        max_edges = max(edges.values(), default = 0)
-
-
-        return len(wall) - max_edges
+        return rows - max(gaps.values(), default=0)
