@@ -3,26 +3,30 @@ class Solution:
         rows = len(grid)
         cols = len(grid[0])
 
-        def dfs(row: int, col: int) -> int:
-            if row < 0 or col < 0 or row >= rows or col >= cols:
+        def dfs(row, col) -> int:
+            if not(0 <= row < rows and 0 <= col < cols and grid[row][col] == 1):
                 return 0
-
-            if grid[row][col] == 0:
-                return 0
-
+            
             grid[row][col] = 0
-            area = 1
-            area += dfs(row, col + 1)
-            area += dfs(row + 1, col)
-            area += dfs(row, col - 1)
-            area += dfs(row - 1, col)
+            size = 1
+            size += dfs(row, col+1)
+            size += dfs(row+1, col)
+            size += dfs(row, col-1)
+            size += dfs(row-1, col)
 
-            return area
+            return size
+
+
 
         max_area = 0
-        for row in range(rows):
-            for col in range(cols):
-                if grid[row][col] == 1:
-                    max_area = max(max_area, dfs(row, col))
+
+        for r in range(rows):
+            for c in range(cols):
+                if grid[r][c] == 1:
+                    max_area = max(max_area, dfs(r, c))
 
         return max_area
+
+
+        
+        
