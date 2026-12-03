@@ -3,13 +3,10 @@ class Solution:
         result = [0] * len(temperatures)
         stack = []
 
-        for i,t in enumerate(temperatures):
-            while stack and stack[-1][1] < t:
-                result[stack[-1][0]] = i - stack[-1][0]
-                stack.pop()
-            stack.append([i, t])
-            
-        return result
+        for i, t in enumerate(temperatures):
+            while stack and temperatures[stack[-1]] < t:
+                j = stack.pop()
+                result[j] = i - j
+            stack.append(i)
 
-        
-        
+        return result
