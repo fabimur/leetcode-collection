@@ -6,7 +6,7 @@ class Solution:
 
         for right, c in enumerate(s):
             freq[c] += 1
-            while  sum(freq.values()) - max(freq.values()) > k:
+            while (right - left + 1) - max(freq.values()) > k:
                 freq[s[left]] -= 1
                 left += 1
             
