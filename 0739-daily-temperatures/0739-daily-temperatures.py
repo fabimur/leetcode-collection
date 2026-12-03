@@ -5,8 +5,8 @@ class Solution:
 
         for i, t in enumerate(temperatures):
             while stack and temperatures[stack[-1]] < t:
-                j = stack.pop()
-                result[j] = i - j
+                result[stack[-1]] = i - stack[-1]
+                stack.pop()
             stack.append(i)
 
         return result
