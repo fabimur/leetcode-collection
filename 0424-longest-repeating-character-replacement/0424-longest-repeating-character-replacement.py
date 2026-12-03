@@ -1,16 +1,17 @@
 class Solution:
     def characterReplacement(self, s: str, k: int) -> int:
-        window = Counter()
-        best = 0
+        freq  = defaultdict(int)
+        longest = 0
         left = 0
 
-        for right in range(len(s)):
-            window[s[right]] += 1
-
-            while (right - left + 1) - max(window.values()) > k:
-                window[s[left]] -= 1
+        for right, c in enumerate(s):
+            freq[c] += 1
+            while  sum(freq.values()) - max(freq.values()) > k:
+                freq[s[left]] -= 1
                 left += 1
+            
+            longest = max(longest, right - left + 1)
 
-            best = max(best, right - left + 1)
+        return longest
 
-        return best
+        
