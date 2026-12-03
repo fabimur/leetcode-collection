@@ -44,6 +44,7 @@ A collection of my resolved Leetcode problems.
 | [0020-valid-parentheses](https://github.com/FabiMur/leetcode-collection/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/FabiMur/leetcode-collection/tree/master/0049-group-anagrams) |
 | [0071-simplify-path](https://github.com/FabiMur/leetcode-collection/tree/master/0071-simplify-path) |
+| [0076-minimum-window-substring](https://github.com/FabiMur/leetcode-collection/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/FabiMur/leetcode-collection/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/FabiMur/leetcode-collection/tree/master/0091-decode-ways) |
 | [0125-valid-palindrome](https://github.com/FabiMur/leetcode-collection/tree/master/0125-valid-palindrome) |
@@ -261,6 +262,7 @@ A collection of my resolved Leetcode problems.
 | [0001-two-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/FabiMur/leetcode-collection/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/FabiMur/leetcode-collection/tree/master/0049-group-anagrams) |
+| [0076-minimum-window-substring](https://github.com/FabiMur/leetcode-collection/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/FabiMur/leetcode-collection/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/FabiMur/leetcode-collection/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/FabiMur/leetcode-collection/tree/master/0133-clone-graph) |
@@ -413,6 +415,7 @@ A collection of my resolved Leetcode problems.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/FabiMur/leetcode-collection/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0076-minimum-window-substring](https://github.com/FabiMur/leetcode-collection/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/FabiMur/leetcode-collection/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/FabiMur/leetcode-collection/tree/master/0239-sliding-window-maximum) |
 | [0424-longest-repeating-character-replacement](https://github.com/FabiMur/leetcode-collection/tree/master/0424-longest-repeating-character-replacement) |
