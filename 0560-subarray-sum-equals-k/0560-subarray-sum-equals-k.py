@@ -1,14 +1,13 @@
 class Solution:
-    def subarraySum(self, nums: list[int], k: int) -> int:
+    def subarraySum(self, nums: List[int], k: int) -> int:
+        counts = defaultdict(int)
+        prefix = 0
         result = 0
-        prefix = defaultdict(int)
-        prefix[0] = 1
-        current_sum = 0
+        counts[0] = 1
 
         for n in nums:
-            current_sum += n
-            result += prefix[current_sum - k]
-            prefix[current_sum] += 1
-
+            prefix += n
+            result += counts[prefix-k]
+            counts[prefix] += 1
 
         return result
